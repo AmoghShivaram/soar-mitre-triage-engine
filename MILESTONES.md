@@ -3,3 +3,4 @@
 - Milestone 3: Completed and verified for `soar-mitre-triage-engine`.
 - Milestone 4: Completed and verified for `soar-mitre-triage-engine`.
 - Milestone 5: Completed and verified for `soar-mitre-triage-engine`.
+- Milestone 6: Completed and verified for `soar-mitre-triage-engine`.
