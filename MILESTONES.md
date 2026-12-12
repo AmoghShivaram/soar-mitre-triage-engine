@@ -9,3 +9,4 @@
 - Dec 12 Sprint #3: Verified `soar-mitre-triage-engine` checks.
 - Dec 12 Sprint #4: Verified `soar-mitre-triage-engine` checks.
 - Dec 12 Sprint #5: Verified `soar-mitre-triage-engine` checks.
+- Dec 12 Sprint #6: Verified `soar-mitre-triage-engine` checks.
