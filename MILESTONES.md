@@ -5,3 +5,4 @@
 - Milestone 5: Completed and verified for `soar-mitre-triage-engine`.
 - Milestone 6: Completed and verified for `soar-mitre-triage-engine`.
 - Dec 12 Sprint #1: Verified `soar-mitre-triage-engine` checks.
+- Dec 12 Sprint #2: Verified `soar-mitre-triage-engine` checks.
